@@ -134,22 +134,22 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #701516; 
-  width: 72.252%;
+  width: 72.260%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
-  width: 15.879%;
+  width: 15.874%;
 " class="progress-item"></span><span style="
   background-color: #41b883; 
-  width: 4.788%;
+  width: 4.787%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 2.388%;
+  width: 2.387%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
   width: 2.376%;
 " class="progress-item"></span><span style="
   background-color: #ece2a9; 
-  width: 0.744%;
+  width: 0.743%;
 " class="progress-item"></span><span style="
   background-color: #c6538c; 
   width: 0.428%;
@@ -206,7 +206,7 @@ div.ellipsis {
   width: 0.012%;
 " class="progress-item"></span><span style="
   background-color: #a52a22; 
-  width: 0.012%;
+  width: 0.011%;
 " class="progress-item"></span><span style="
   background-color: #c22d40; 
   width: 0.010%;
@@ -299,7 +299,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Ruby</span>
-  <span class="percent">72.25%</span>
+  <span class="percent">72.26%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -315,7 +315,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Go</span>
-  <span class="percent">15.88%</span>
+  <span class="percent">15.87%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
