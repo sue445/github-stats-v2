@@ -134,19 +134,19 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #701516; 
-  width: 72.334%;
+  width: 72.346%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
-  width: 15.831%;
+  width: 15.826%;
 " class="progress-item"></span><span style="
   background-color: #41b883; 
-  width: 4.768%;
+  width: 4.765%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 2.378%;
+  width: 2.377%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 2.372%;
+  width: 2.371%;
 " class="progress-item"></span><span style="
   background-color: #ece2a9; 
   width: 0.740%;
@@ -299,7 +299,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Ruby</span>
-  <span class="percent">72.33%</span>
+  <span class="percent">72.35%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -331,7 +331,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Vue</span>
-  <span class="percent">4.77%</span>
+  <span class="percent">4.76%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
