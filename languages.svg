@@ -134,22 +134,22 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #701516; 
-  width: 72.355%;
+  width: 72.365%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
-  width: 15.823%;
+  width: 15.812%;
 " class="progress-item"></span><span style="
   background-color: #41b883; 
-  width: 4.751%;
+  width: 4.747%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 2.388%;
+  width: 2.386%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 2.370%;
+  width: 2.377%;
 " class="progress-item"></span><span style="
   background-color: #ece2a9; 
-  width: 0.738%;
+  width: 0.737%;
 " class="progress-item"></span><span style="
   background-color: #c6538c; 
   width: 0.424%;
@@ -167,7 +167,7 @@ div.ellipsis {
   width: 0.086%;
 " class="progress-item"></span><span style="
   background-color: #4B6C4B; 
-  width: 0.086%;
+  width: 0.085%;
 " class="progress-item"></span><span style="
   background-color: #77d9fb; 
   width: 0.037%;
@@ -185,7 +185,7 @@ div.ellipsis {
   width: 0.028%;
 " class="progress-item"></span><span style="
   background-color: #fcb32c; 
-  width: 0.028%;
+  width: 0.027%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
   width: 0.026%;
@@ -299,7 +299,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Ruby</span>
-  <span class="percent">72.35%</span>
+  <span class="percent">72.36%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -315,7 +315,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Go</span>
-  <span class="percent">15.82%</span>
+  <span class="percent">15.81%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -363,7 +363,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Java</span>
-  <span class="percent">2.37%</span>
+  <span class="percent">2.38%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
