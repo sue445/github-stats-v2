@@ -134,19 +134,19 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #701516; 
-  width: 72.411%;
+  width: 72.430%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
-  width: 15.806%;
+  width: 15.794%;
 " class="progress-item"></span><span style="
   background-color: #41b883; 
-  width: 4.729%;
+  width: 4.725%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 2.377%;
+  width: 2.375%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 2.372%;
+  width: 2.370%;
 " class="progress-item"></span><span style="
   background-color: #ece2a9; 
   width: 0.734%;
@@ -274,6 +274,9 @@ div.ellipsis {
   background-color: #c065db; 
   width: 0.000%;
 " class="progress-item"></span><span style="
+  background-color: #000; 
+  width: 0.000%;
+" class="progress-item"></span><span style="
   background-color: #db5855; 
   width: 0.000%;
 " class="progress-item"></span><span style="
@@ -299,7 +302,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Ruby</span>
-  <span class="percent">72.41%</span>
+  <span class="percent">72.43%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -315,7 +318,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Go</span>
-  <span class="percent">15.81%</span>
+  <span class="percent">15.79%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -475,7 +478,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Yacc</span>
-  <span class="percent">0.09%</span>
+  <span class="percent">0.08%</span>
 </li>
 <li style="animation-delay: 1950ms;">
   <svg 
@@ -1041,6 +1044,22 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
+      style="fill: #000;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">Linker Script</span>
+  <span class="percent">0.00%</span>
+</li>
+<li style="animation-delay: 7350ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
       style="fill: #db5855;" 
       viewBox="0 0 16 16" 
       version="1.1" 
@@ -1053,7 +1072,7 @@ div.ellipsis {
   <span class="lang">Clojure</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 7350ms;">
+<li style="animation-delay: 7500ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
